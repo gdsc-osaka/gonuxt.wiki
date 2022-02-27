@@ -62,3 +62,9 @@ GitHub上での作業:
 ```
 
 Pull requestを作成してから実装を開始し、完了したらreview requestを送ってください。
+
+
+## 参考: Pull Request
+(いずれもマージ済みのもの)
+
+- https://github.com/gdsc-osaka/gonuxt/pull/12
