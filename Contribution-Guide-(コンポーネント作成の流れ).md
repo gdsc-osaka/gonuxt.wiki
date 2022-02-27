@@ -7,9 +7,9 @@ ES = Engineering Staff, Admin = Engineering Manager & MSJ Staff
 
 1. (ES) 担当したい[コンポーネント](https://docs.google.com/presentation/d/13BA7Ol3sZFcLYRL2Gw9d5YMDgsymD20LJo8S_rJViAM/edit?usp=sharing)をSlackで提案
 1. (Admin) 実装の難しさと技量を考慮して担当をAssign 
-1. (ES) feat-xxブランチを作成、空コミット作成、Push し、Pull Requestを Draftで作成
+1. (ES) feat-xxブランチを作成、空コミット作成、Push し、[Pull Request](https://github.com/gdsc-osaka/gonuxt/pulls) を Draftで作成
 1. (ES) Pull Requestを作成したことを、Adminに連絡
-1. (Admin) GitHub Project に登録
+1. (Admin) [GitHub Project](https://github.com/orgs/gdsc-osaka/projects/1) に登録
 1. (ES) 実装 !!  (定期的なPush & Issueに実装メモ)
 1. (ES) 実装完了 --> Review Request
 1. (Admin) Code Review
